@@ -25,6 +25,6 @@
     "url": "https://github.com/filestack/picker-plugins/issues"
   },
   "dependencies": {
-    "webpack": "^4.44.1"
+    "webpack": "^5.107.2"
   }
 }
